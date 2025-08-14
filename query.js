@@ -67,7 +67,7 @@ async function chatting(userProblem) {
   });
 
   //console.log('\n');
-  //console.log(response.text);
+  console.log(response.text);
 }
 
 //2nd llm to make context meaning full like (1st que + ans + 2nd que)
